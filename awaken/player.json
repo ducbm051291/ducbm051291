@@ -143,7 +143,7 @@
     {
       "id": "diligent",
       "tier": 2,
-      "value": 226
+      "value": 227
     },
     {
       "id": "daily-grinder",
@@ -158,12 +158,12 @@
     {
       "id": "quest-hunter",
       "tier": 1,
-      "value": 78
+      "value": 80
     },
     {
       "id": "boss-slayer",
       "tier": 1,
-      "value": 6
+      "value": 7
     },
     {
       "id": "escape-artist",
@@ -178,6 +178,11 @@
   ],
   "quests": {
     "days": [
+      {
+        "date": "2026-12-03",
+        "cleared": 2,
+        "total": 3
+      },
       {
         "date": "2026-12-01",
         "cleared": 2,
@@ -462,8 +467,9 @@
     "perfectDays": 4,
     "run": 0,
     "bestRun": 1,
-    "questsDone": 78,
+    "questsDone": 80,
     "bosses": [
+      "2026-11-30",
       "2026-11-23",
       "2026-11-16",
       "2026-10-26",
@@ -480,5 +486,5 @@
       "mp"
     ]
   },
-  "syncedAt": "2026-12-02T14:24:19.363Z"
+  "syncedAt": "2026-12-03T18:45:33.212Z"
 }
