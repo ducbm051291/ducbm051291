@@ -138,12 +138,12 @@
     {
       "id": "berserker",
       "tier": 1,
-      "value": 25
+      "value": 27
     },
     {
       "id": "diligent",
       "tier": 2,
-      "value": 227
+      "value": 228
     },
     {
       "id": "daily-grinder",
@@ -158,7 +158,7 @@
     {
       "id": "quest-hunter",
       "tier": 1,
-      "value": 80
+      "value": 82
     },
     {
       "id": "boss-slayer",
@@ -178,6 +178,11 @@
   ],
   "quests": {
     "days": [
+      {
+        "date": "2026-12-04",
+        "cleared": 2,
+        "total": 3
+      },
       {
         "date": "2026-12-03",
         "cleared": 2,
@@ -467,7 +472,7 @@
     "perfectDays": 4,
     "run": 0,
     "bestRun": 1,
-    "questsDone": 80,
+    "questsDone": 82,
     "bosses": [
       "2026-11-30",
       "2026-11-23",
@@ -486,5 +491,5 @@
       "mp"
     ]
   },
-  "syncedAt": "2026-12-03T18:45:33.212Z"
+  "syncedAt": "2026-12-04T23:49:38.976Z"
 }
