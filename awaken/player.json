@@ -48,7 +48,22 @@
       "percentile": 0.812807557345121
     }
   ],
-  "events": [],
+  "events": [
+    {
+      "kind": "achievement",
+      "subject": "berserker",
+      "from": "1",
+      "to": "2",
+      "at": "2026-12-24T21:56:35.381Z"
+    },
+    {
+      "kind": "achievement",
+      "subject": "boss-slayer",
+      "from": "1",
+      "to": "2",
+      "at": "2026-12-24T21:56:35.381Z"
+    }
+  ],
   "achievements": [
     {
       "id": "pull-shark",
@@ -137,18 +152,18 @@
     },
     {
       "id": "berserker",
-      "tier": 1,
-      "value": 27
+      "tier": 2,
+      "value": 30
     },
     {
       "id": "diligent",
       "tier": 2,
-      "value": 227
+      "value": 228
     },
     {
       "id": "daily-grinder",
       "tier": 1,
-      "value": 9
+      "value": 10
     },
     {
       "id": "perfect-week",
@@ -158,12 +173,12 @@
     {
       "id": "quest-hunter",
       "tier": 1,
-      "value": 117
+      "value": 120
     },
     {
       "id": "boss-slayer",
-      "tier": 1,
-      "value": 9
+      "tier": 2,
+      "value": 10
     },
     {
       "id": "escape-artist",
@@ -178,6 +193,11 @@
   ],
   "quests": {
     "days": [
+      {
+        "date": "2026-12-24",
+        "cleared": 3,
+        "total": 3
+      },
       {
         "date": "2026-12-23",
         "cleared": 2,
@@ -472,18 +492,14 @@
         "date": "2026-10-25",
         "cleared": 1,
         "total": 3
-      },
-      {
-        "date": "2026-10-24",
-        "cleared": 1,
-        "total": 3
       }
     ],
-    "perfectDays": 9,
-    "run": 0,
+    "perfectDays": 10,
+    "run": 1,
     "bestRun": 2,
-    "questsDone": 117,
+    "questsDone": 120,
     "bosses": [
+      "2026-12-21",
       "2026-12-14",
       "2026-12-07",
       "2026-11-30",
@@ -504,5 +520,5 @@
       "weekend"
     ]
   },
-  "syncedAt": "2026-12-23T21:53:51.128Z"
+  "syncedAt": "2026-12-24T21:56:35.381Z"
 }
