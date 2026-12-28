@@ -1,0 +1,29 @@
+{
+  "username": "ducbm051291",
+  "name": "David Bui",
+  "class": "Ranger",
+  "role": "Mobile Developer",
+  "dialogue": "I build apps for iOS and Android.",
+  "inventory": [
+    { "label": "Swift", "item": "sword" },
+    { "label": "Flutter", "item": "bow" },
+    { "label": "Dart", "item": "potion" },
+    { "label": "Kotlin", "item": "shield" },
+    { "label": "TypeScript", "item": "book" },
+    { "label": "Git", "item": "branch" }
+  ],
+  "quests": [
+    {
+      "id": "currency-converter",
+      "title": "Currency Converter",
+      "detail": "Offline-first Flutter app",
+      "url": "https://github.com/ducbm051291/currencyconverter"
+    },
+    {
+      "id": "dswiftkit",
+      "title": "DSwiftKit",
+      "detail": "Reusable Swift toolkit",
+      "url": "https://github.com/ducbm051291/DSwiftKit"
+    }
+  ]
+}
