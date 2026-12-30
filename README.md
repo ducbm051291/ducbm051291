@@ -3,7 +3,7 @@
 
 <img src="rpg/cards/hero.svg" width="100%" alt="David Bui, level 10 Mobile Developer. I build apps for iOS and Android.">
 
-<img src="rpg/cards/status.svg" width="100%" alt="Status: level 10 Ranger, 2195 contributions in the last year, 149 public pull requests, stars: 1, followers: 5">
+<img src="rpg/cards/status.svg" width="100%" alt="Status: level 10 Ranger, 2214 contributions in the last year, 149 public pull requests, stars: 1, followers: 5">
 
 <img src="rpg/cards/inventory.svg" width="100%" alt="Inventory: Swift, Flutter, Dart, Kotlin, TypeScript, Git">
 
